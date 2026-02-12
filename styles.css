@@ -1,0 +1,68 @@
+body {
+    font-family: 'Pacifico', cursive;
+    margin: 20px;
+    height: 70%;              
+    display: flex;              
+    justify-content: center;    
+    align-items: center;        
+    background-color: #ffe6e6; 
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+}
+.container {
+    background-color: white;   
+    padding: 40px;
+    border-radius: 20px;        
+    box-shadow: 0px 0px 15px 1px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {   
+    font-size: 3em;
+    color: #355c7d;
+    margin-bottom : 30px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 1.1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.yes_button {
+    font-family : 'Pacifico', cursive;
+    font-size: 1.7em;
+    padding: 16px 25px;
+    background-color: #ff6fa6;
+    color: rgb(255, 255, 255);
+    border: none;
+    margin-right: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 25px 13px rgba(255,111,166,0.5);
+}
+
+.no_button {
+    font-family : 'Pacifico', cursive;
+    font-size: 1.7em;
+    padding: 16px 25px;
+    background-color: #999;
+    color: white;
+    border: none;
+    margin-left: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 25px 13px rgba(153,153,153,0.5);
+}
+
+.gif_container {
+    margin-top: 10px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
